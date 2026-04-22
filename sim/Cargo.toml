@@ -35,7 +35,7 @@ max-align-32 = ["mcuboot-sys/max-align-32"]
 [dependencies]
 byteorder = "1.3"
 libc = "0.2"
-rand = { version = "0.8", features = ["small_rng"] }
+rand = { version = "0.10", features = ["small_rng"] }
 docopt = "1.1.0"
 serde = "1.0"
 serde_derive = "1.0"
